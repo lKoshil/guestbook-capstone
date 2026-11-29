@@ -3,9 +3,8 @@ __pycache__/
 *.py[cod]
 *$py.class
 .venv/
-.python-version
 
-# Окружение и секреты
+# Environment and secrets
 .env
 *.env
 
@@ -13,3 +12,13 @@ __pycache__/
 .vscode/
 .idea/
 
+# Docker
+Dockerfile*
+docker-compose*
+compose*
+.dockerignore
+
+# Tests and docs (not needed in image)
+tests/
+RUNBOOK.md
+CHANGELOG.md
