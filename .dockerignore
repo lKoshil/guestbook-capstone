@@ -1,0 +1,32 @@
+# Секреты и окружение
+.env
+*.env
+
+# Git
+.git
+.gitignore
+
+# Виртуальное окружение
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+Dockerfile*
+docker-compose*
+compose*
+.dockerignore
+
+# Тесты и документация (не нужны в образе)
+tests/
+README.md
+RUNBOOK.md
+CHANGELOG.md

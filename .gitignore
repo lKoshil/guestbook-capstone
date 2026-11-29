@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.python-version
+
+# Окружение и секреты
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
